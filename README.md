@@ -1,6 +1,7 @@
 # Machina Homebrew tap
 
 ```sh
+brew tap kiazh/machina
 brew install kiazh/machina/machina-harness
 machina
 ```
