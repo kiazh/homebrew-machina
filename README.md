@@ -2,6 +2,8 @@
 
 ```sh
 brew tap kiazh/machina
+# Homebrew 7+ requires trust for third-party formulas.
+brew trust --formula kiazh/machina/machina-harness
 brew install kiazh/machina/machina-harness
 machina
 ```
