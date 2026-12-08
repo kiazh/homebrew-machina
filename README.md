@@ -1,13 +1,15 @@
 # Machina Homebrew tap
 
 ```sh
-brew tap kiazh/machina
-# Homebrew 7+ requires trust for third-party formulas.
-brew trust --formula kiazh/machina/machina-harness
-brew install kiazh/machina/machina-harness
+brew install kiazh/machina/machina
 machina
 ```
 
-The first launch runs Machina Setup. The formula installs a lightweight launcher and pins its release archive checksum.
+Homebrew taps the formula automatically. After tapping, the short form works:
 
-[Machina Harness](https://github.com/kiazh/Machina-Harness)
+```sh
+brew tap kiazh/machina
+brew install machina
+```
+
+Bare `brew install machina` without a tap requires a homebrew-core formula.
